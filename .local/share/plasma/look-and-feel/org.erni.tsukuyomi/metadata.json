@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [ { "Name": "Erni" } ],
+        "Category": "",
+        "Description": "tsukuyomi: czerń, biel, jedna czerwień",
+        "Id": "org.erni.tsukuyomi",
+        "License": "GPL-2.0+",
+        "Name": "Tsukuyomi",
+        "Version": "1.0"
+    },
+    "X-Plasma-APIVersion": "2"
+}

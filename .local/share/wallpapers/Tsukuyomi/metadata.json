@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Id": "Tsukuyomi",
+    "Name": "Tsukuyomi",
+    "Description": "tsukuyomi",
+    "License": "CC-BY-SA-4.0",
+    "Authors": [
+      {
+        "Name": "Erni"
+      }
+    ]
+  }
+}
