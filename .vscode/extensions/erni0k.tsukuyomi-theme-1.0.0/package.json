@@ -1,0 +1,28 @@
+{
+	"name": "tsukuyomi-theme",
+	"displayName": "Tsukuyomi",
+	"description": "Czerń, biel i jedna czerwień",
+	"version": "1.0.0",
+	"publisher": "erni0k",
+	"license": "MIT",
+	"engines": {
+		"vscode": "^1.70.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Tsukuyomi",
+				"uiTheme": "vs-dark",
+				"path": "./themes/tsukuyomi.json"
+			}
+		]
+	},
+	"__metadata": {
+		"installedTimestamp": 1797293049349,
+		"targetPlatform": "undefined",
+		"size": 12468
+	}
+}

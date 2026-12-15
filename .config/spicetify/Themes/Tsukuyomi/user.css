@@ -1,0 +1,21 @@
+/* tsukuyomi — dodatki do Spotify (Spicetify) */
+
+/* czasy i numery utworów monospace */
+.main-trackList-rowSectionIndex,
+.main-trackList-rowDuration,
+.playback-bar__progress-time-elapsed,
+.playback-bar__progress-time {
+  font-family: "JetBrains Mono", monospace !important;
+}
+
+/* kropkowa siatka pod główną zawartością */
+.Root__main-view {
+  background-image: radial-gradient(#141414 1px, transparent 1.3px);
+  background-size: 24px 24px;
+}
+
+/* bez kolorowych gradientów nad albumami i playlistami */
+.main-entityHeader-backgroundColor,
+.main-actionBarBackground-background {
+  background: transparent !important;
+}
