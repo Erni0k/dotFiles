@@ -1,0 +1,156 @@
+[ColorEffects:Disabled]
+ChangeSelectionColor=
+Color=
+ColorAmount=
+ColorEffect=
+ContrastAmount=
+ContrastEffect=
+Enable=
+IntensityAmount=
+IntensityEffect=
+
+[ColorEffects:Inactive]
+ChangeSelectionColor=
+Color=
+ColorAmount=
+ColorEffect=
+ContrastAmount=
+ContrastEffect=
+Enable=
+IntensityAmount=
+IntensityEffect=
+
+[Colors:Button]
+BackgroundAlternate=12,12,12
+BackgroundNormal=22,22,22
+DecorationFocus=215,25,33
+DecorationHover=215,25,33
+ForegroundActive=255,255,255
+ForegroundInactive=130,130,130
+ForegroundLink=255,255,255
+ForegroundNegative=255,59,65
+ForegroundNeutral=201,180,138
+ForegroundNormal=230,230,230
+ForegroundPositive=159,184,160
+ForegroundVisited=130,130,130
+
+[Colors:Complementary]
+BackgroundAlternate=12,12,12
+BackgroundNormal=0,0,0
+DecorationFocus=215,25,33
+DecorationHover=215,25,33
+ForegroundActive=255,255,255
+ForegroundInactive=130,130,130
+ForegroundLink=255,255,255
+ForegroundNegative=255,59,65
+ForegroundNeutral=201,180,138
+ForegroundNormal=230,230,230
+ForegroundPositive=159,184,160
+ForegroundVisited=130,130,130
+
+[Colors:Header]
+BackgroundAlternate=12,12,12
+BackgroundNormal=0,0,0
+DecorationFocus=215,25,33
+DecorationHover=215,25,33
+ForegroundActive=255,255,255
+ForegroundInactive=130,130,130
+ForegroundLink=255,255,255
+ForegroundNegative=255,59,65
+ForegroundNeutral=201,180,138
+ForegroundNormal=230,230,230
+ForegroundPositive=159,184,160
+ForegroundVisited=130,130,130
+
+[Colors:Selection]
+BackgroundAlternate=215,25,33
+BackgroundNormal=215,25,33
+DecorationFocus=215,25,33
+DecorationHover=215,25,33
+ForegroundActive=255,255,255
+ForegroundInactive=130,130,130
+ForegroundLink=255,255,255
+ForegroundNegative=255,59,65
+ForegroundNeutral=201,180,138
+ForegroundNormal=255,255,255
+ForegroundPositive=159,184,160
+ForegroundVisited=130,130,130
+
+[Colors:Tooltip]
+BackgroundAlternate=12,12,12
+BackgroundNormal=8,8,8
+DecorationFocus=215,25,33
+DecorationHover=215,25,33
+ForegroundActive=255,255,255
+ForegroundInactive=130,130,130
+ForegroundLink=255,255,255
+ForegroundNegative=255,59,65
+ForegroundNeutral=201,180,138
+ForegroundNormal=230,230,230
+ForegroundPositive=159,184,160
+ForegroundVisited=130,130,130
+
+[Colors:View]
+BackgroundAlternate=12,12,12
+BackgroundNormal=0,0,0
+DecorationFocus=215,25,33
+DecorationHover=215,25,33
+ForegroundActive=255,255,255
+ForegroundInactive=130,130,130
+ForegroundLink=255,255,255
+ForegroundNegative=255,59,65
+ForegroundNeutral=201,180,138
+ForegroundNormal=230,230,230
+ForegroundPositive=159,184,160
+ForegroundVisited=130,130,130
+
+[Colors:Window]
+BackgroundAlternate=12,12,12
+BackgroundNormal=8,8,8
+DecorationFocus=215,25,33
+DecorationHover=215,25,33
+ForegroundActive=255,255,255
+ForegroundInactive=130,130,130
+ForegroundLink=255,255,255
+ForegroundNegative=255,59,65
+ForegroundNeutral=201,180,138
+ForegroundNormal=230,230,230
+ForegroundPositive=159,184,160
+ForegroundVisited=130,130,130
+
+[General]
+AccentColor=215,25,33
+ColorSchemeHash=7f2bbbbc507e07dfcdb9db87b8c429f0a8da12a9
+TerminalApplication=kitty
+TerminalService=kitty.desktop
+fixed=JetBrains Mono,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+
+[KDE]
+LookAndFeelPackage=org.erni.tsukuyomi
+contrast=4
+frameContrast=0.2
+
+[KFileDialog Settings]
+Allow Expansion=false
+Automatically select filename extension=true
+Breadcrumb Navigation=false
+Decoration position=2
+Show Full Path=false
+Show Inline Previews=true
+Show Preview=false
+Show Speedbar=true
+Show hidden files=true
+Sort by=Date
+Sort directories first=true
+Sort hidden files last=false
+Sort reversed=false
+Speedbar Width=140
+View Style=DetailTree
+
+[WM]
+activeBackground=0,0,0
+activeBlend=0,0,0
+activeForeground=255,255,255
+inactiveBackground=0,0,0
+inactiveBlend=0,0,0
+inactiveForeground=130,130,130
