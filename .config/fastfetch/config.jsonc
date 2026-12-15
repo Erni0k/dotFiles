@@ -1,0 +1,32 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/tsukuyomi.txt",
+    "color": { "1": "white", "2": "red", "3": "90" },
+    "padding": { "top": 1, "left": 1, "right": 4 }
+  },
+  "display": {
+    "separator": "  ",
+    "color": { "keys": "90", "title": "white" },
+    "key": { "width": 10 }
+  },
+  "modules": [
+    "break",
+    { "type": "title", "color": { "user": "white", "at": "red", "host": "white" } },
+    { "type": "custom", "format": "\u001b[90m· · · · · · · · · · · · · · · ·" },
+    { "type": "os", "key": "● os" },
+    { "type": "kernel", "key": "○ kernel" },
+    { "type": "de", "key": "○ de" },
+    { "type": "shell", "key": "○ shell" },
+    { "type": "terminal", "key": "○ term" },
+    { "type": "custom", "format": "\u001b[90m· · · · · · · · · · · · · · · ·" },
+    { "type": "cpu", "key": "● cpu" },
+    { "type": "gpu", "key": "○ gpu" },
+    { "type": "memory", "key": "○ ram" },
+    { "type": "disk", "key": "○ disk", "folders": "/" },
+    { "type": "uptime", "key": "○ up" },
+    { "type": "localip", "key": "○ lan" },
+    "break",
+    { "type": "colors", "symbol": "circle" }
+  ]
+}
