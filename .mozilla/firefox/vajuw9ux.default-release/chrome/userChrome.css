@@ -1,0 +1,59 @@
+/* tsukuyomi — wygląd okna Firefoksa */
+:root {
+  --n-bg: #000000;
+  --n-bg2: #0c0c0c;
+  --n-line: #262626;
+  --n-fg: #e6e6e6;
+  --n-dim: #7a7a7a;
+  --n-red: #d71921;
+
+  --lwt-accent-color: var(--n-bg) !important;
+  --lwt-inactive-accent-color: var(--n-bg) !important;
+  --lwt-text-color: var(--n-fg) !important;
+  --toolbar-bgcolor: var(--n-bg) !important;
+  --toolbar-color: var(--n-fg) !important;
+  --toolbar-field-background-color: var(--n-bg2) !important;
+  --toolbar-field-focus-background-color: var(--n-bg2) !important;
+  --toolbar-field-color: var(--n-fg) !important;
+  --toolbar-field-focus-color: var(--n-fg) !important;
+  --toolbar-field-border-color: var(--n-line) !important;
+  --toolbar-field-focus-border-color: var(--n-red) !important;
+  --focus-outline-color: var(--n-red) !important;
+  --tab-selected-bgcolor: var(--n-bg2) !important;
+  --tab-selected-textcolor: #ffffff !important;
+  --arrowpanel-background: var(--n-bg) !important;
+  --arrowpanel-color: var(--n-fg) !important;
+  --arrowpanel-border-color: var(--n-line) !important;
+  --chrome-content-separator-color: var(--n-line) !important;
+  --urlbarView-highlight-background: var(--n-red) !important;
+  --urlbarView-highlight-color: #ffffff !important;
+}
+
+#navigator-toolbox {
+  background-color: var(--n-bg) !important;
+  border-bottom: 1px solid var(--n-line) !important;
+}
+
+#urlbar-input,
+.urlbarView,
+.tab-label {
+  font-family: "JetBrains Mono", monospace !important;
+}
+.tab-label { font-size: 11px !important; }
+
+/* aktywna karta: czerwona kropka przed tytułem */
+.tabbrowser-tab[selected] .tab-content::before {
+  content: "";
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  margin-inline-end: 7px;
+  border-radius: 50%;
+  background: var(--n-red);
+}
+.tabbrowser-tab:not([selected]) .tab-label { color: var(--n-dim) !important; }
+
+#urlbar[focused] > #urlbar-background {
+  outline: 1px solid var(--n-red) !important;
+  box-shadow: none !important;
+}

@@ -1,0 +1,8 @@
+/* tsukuyomi — nowa karta */
+@-moz-document url("about:newtab"), url("about:home"), url("about:privatebrowsing") {
+  html, body {
+    background-color: #000000 !important;
+    background-image: radial-gradient(#1e1e1e 1px, transparent 1.3px) !important;
+    background-size: 28px 28px !important;
+  }
+}

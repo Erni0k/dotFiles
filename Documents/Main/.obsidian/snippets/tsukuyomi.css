@@ -1,0 +1,59 @@
+/* tsukuyomi — snippet do Obsidiana (tryb ciemny) */
+.theme-dark {
+  --background-primary: #000000;
+  --background-primary-alt: #060606;
+  --background-secondary: #080808;
+  --background-secondary-alt: #0c0c0c;
+  --background-modifier-border: #222222;
+  --background-modifier-hover: rgba(255, 255, 255, 0.05);
+  --background-modifier-active-hover: rgba(215, 25, 33, 0.15);
+  --text-normal: #e6e6e6;
+  --text-muted: #8a8a8a;
+  --text-faint: #4d4d4d;
+  --text-accent: #ff3b41;
+  --text-accent-hover: #ffffff;
+  --text-selection: rgba(215, 25, 33, 0.35);
+  --interactive-accent: #d71921;
+  --interactive-accent-hover: #ff3b41;
+  --checkbox-color: #d71921;
+  --checkbox-color-hover: #ff3b41;
+  --code-background: #0c0c0c;
+  --code-normal: #cfcfcf;
+  --blockquote-border-color: #d71921;
+  --hr-color: #2a2a2a;
+  --tag-background: transparent;
+  --tag-border-color: #3a3a3a;
+  --tag-border-width: 1px;
+  --tag-color: #bdbdbd;
+  --titlebar-background: #000000;
+  --titlebar-background-focused: #000000;
+  --tab-container-background: #000000;
+  --ribbon-background: #000000;
+  --font-monospace-theme: "JetBrains Mono";
+  --h1-font: "JetBrains Mono", monospace;
+  --h2-font: "JetBrains Mono", monospace;
+  --h1-color: #ffffff;
+  --h2-color: #ffffff;
+  --h3-color: #e6e6e6;
+  --graph-node: #e6e6e6;
+  --graph-node-focused: #d71921;
+  --graph-line: #2a2a2a;
+}
+
+/* kropkowa siatka w tle notatek */
+.theme-dark .workspace-leaf-content[data-type="markdown"] .view-content {
+  background-image: radial-gradient(#1a1a1a 1px, transparent 1.3px);
+  background-size: 24px 24px;
+}
+
+/* nagłówki: wersaliki, rozstrzelone, czerwona kropka przy H1 */
+.theme-dark .markdown-rendered h1,
+.theme-dark .markdown-rendered h2 {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.theme-dark .markdown-rendered h1::before {
+  content: "● ";
+  color: #d71921;
+}
+.theme-dark .markdown-rendered h1 { border-bottom: 1px dotted #3a3a3a; padding-bottom: 0.3em; }
