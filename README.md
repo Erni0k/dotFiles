@@ -2,7 +2,14 @@
 
 KDE Plasma 6 rice on Fedora: black, white and a single red (`#d71921`).
 
-<!-- ![desktop](screenshots/desktop.png) -->
+![desktop](screenshots/desktop.png)
+
+| | |
+|---|---|
+| ![terminal](screenshots/terminal_btop.png) | ![dolphin](screenshots/dolphin.png) |
+| kitty + fastfetch, btop | Dolphin |
+
+![lockscreen](screenshots/lockscreen.png)
 
 | | |
 |---|---|
