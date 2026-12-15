@@ -17,7 +17,7 @@ KDE Plasma 6 rice on Fedora: black, white and a single red (`#d71921`).
 | DE | KDE Plasma 6 |
 | Terminal | kitty, zsh + Oh My Zsh |
 | Font | JetBrains Mono |
-| Colors / icons | `Tsukuyomi.colors` / Tsukuyomi (own) |
+| Colors / icons | `Tsukuyomi.colors` / Papirus-Dark with grey folders (`Tsukuyomi` variant) |
 | Cursor / GTK | Breeze_Light / Breeze (dark) |
 | Wallpapers | [`walls/`](walls), `Tsukuyomi` |
 | Also themed | fastfetch, btop, Firefox (userChrome), Spicetify, VS Code, Obsidian, SDDM, Plymouth |
